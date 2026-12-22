@@ -14,6 +14,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <nav aria-label="Main navigation">
         <Link href="/#experience">Experience</Link>
         <Link href="/#projects">Projects</Link>
+        <Link href="/#skills">Skills</Link>
         <Link className="nav-contact" href="/contact">Contact <span aria-hidden="true">↗</span></Link>
       </nav>
     </header>

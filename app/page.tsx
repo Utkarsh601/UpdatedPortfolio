@@ -57,12 +57,27 @@ export default function Home() {
         </div>
       </div>
     </section>
-    <section id="about">
-      <div><small>About / India</small><h2>Utkarsh Mishra</h2></div>
+    <section id="about" aria-labelledby="about-heading">
       <div>
-        <p>I like working where interface design meets backend logic. A workflow editor is a good example. What should happen if two steps depend on each other? How can the editor explain the problem before someone runs the flow?</p>
-        <p>I work with React, TypeScript, Node.js and PostgreSQL. I graduated from G.L. Bajaj Institute of Technology and Management in 2025 with a B.Tech in Computer Science and Engineering.</p>
-        <a href="https://leetcode.com/u/UtkarshM01/">LeetCode ↗</a>
+        <small>About</small>
+        <h2 id="about-heading">I work across the interface and the services behind it.</h2>
+      </div>
+      <div className="about-copy">
+        <p>I’m a full-stack engineer based in India. At Qualtech, I work on visual workflows and document review tools for financial services. Earlier, I tested and integrated 5G systems at Telaverge.</p>
+        <p>I earned a B.Tech in Computer Science and Engineering from G.L. Bajaj Institute of Technology and Management in 2025.</p>
+        <a href="https://leetcode.com/u/UtkarshM01/">See my LeetCode profile ↗</a>
+      </div>
+    </section>
+    <section id="skills" aria-labelledby="skills-heading">
+      <div className="section-heading">
+        <small>What I use</small>
+        <h2 id="skills-heading">Technical skills</h2>
+      </div>
+      <div className="skills-grid">
+        <div className="skill-group"><h3>Frontend</h3><p>React, Next.js, TypeScript, React Flow, Zustand and Tailwind CSS</p><span>Visual workflow editor at Qualtech</span></div>
+        <div className="skill-group"><h3>Backend</h3><p>Node.js, Express, REST APIs and Socket.IO</p><span>Onboarding services at Qualtech</span></div>
+        <div className="skill-group"><h3>Data</h3><p>PostgreSQL, Prisma, MongoDB and Redis</p><span>Professional work and Notizen</span></div>
+        <div className="skill-group"><h3>Applied AI</h3><p>Agent workflows, OCR integration and document intelligence</p><span>Financial services work at Qualtech</span></div>
       </div>
     </section>
   </>

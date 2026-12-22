@@ -34,7 +34,7 @@ p { color: #c3ccd5; max-width: 54ch }
 .planner button { position: relative; margin-top: 30px }
 .planner button:before { content: ''; width: 1px; height: 30px; background: #789d90; position: absolute; bottom: 100%; left: 50% }
 [role=status] { margin: 20px auto 0; background: var(--ink); padding: 14px; border-radius: 8px; color: var(--mint); font-size: 14px; max-width: none }
-#experience,#projects,footer { border-top: 1px solid #92a1aa; padding-top: 24px }
+#experience,#projects,#skills,footer { border-top: 1px solid #92a1aa; padding-top: 24px }
 strong { display: block; margin-bottom: 8px }
 #about { align-items: start }
 footer { padding: 42px 0 56px }
@@ -89,7 +89,23 @@ nav .nav-contact { border: 1px solid #47655a; color: var(--mint); padding: 0 14p
 @media (max-width: 540px) {
   .brand-name { display: none }
   nav .nav-contact { padding: 0 9px }
+  header { flex-wrap: wrap }
+  header nav { width: 100%; justify-content: space-between }
+  header nav a { padding: 0 4px }
 }
+
+.about-copy { display: grid; gap: 18px }
+.about-copy p { margin: 0 }
+.about-copy a { color: var(--mint) }
+#skills { padding-bottom: clamp(56px, 8vw, 96px) }
+.section-heading { margin-bottom: 24px }
+.section-heading h2 { margin-top: 8px }
+.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
+.skill-group { padding: clamp(20px, 3vw, 30px); background: #171e25; border: 1px solid var(--line); border-radius: 14px }
+.skill-group h3 { margin: 0 0 12px; font-size: 21px }
+.skill-group p { margin-bottom: 24px }
+.skill-group span { display: block; color: var(--mint); font-size: 13px }
+@media (max-width: 700px) { .skills-grid { grid-template-columns: 1fr } }
 
 .contact-page { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(28px, 7vw, 90px); align-items: start; min-height: 65vh; padding: clamp(72px, 10vw, 150px) 0 }
 .contact-page h1 { max-width: 12ch }
