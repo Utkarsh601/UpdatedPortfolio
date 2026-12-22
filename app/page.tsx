@@ -3,44 +3,47 @@ import Link from 'next/link'
 export default function Home() {
   return <>
     <section className="hero">
-      <small>Full-stack engineer · India</small>
-      <h1>Utkarsh Mishra<span>.</span></h1>
-      <p>I build web applications with React, TypeScript and Node.js. At Qualtech, I work on AI-assisted onboarding and document review tools for financial services.</p>
-      <div className="hero-actions">
-        <a className="action" href="#experience">View experience ↓</a>
-        <a href="#projects">View personal projects →</a>
+      <div className="hero-copy">
+        <small>Full-stack engineer · India</small>
+        <h1>Utkarsh<br/>Mishra<span>.</span></h1>
+        <p className="hero-lead">I build interfaces and backend systems for complex workflows.</p>
+        <p>At Qualtech, I work on AI-assisted onboarding and document review tools for financial services.</p>
+        <div className="hero-actions">
+          <a className="action" href="#experience">Explore my work ↓</a>
+          <Link href="/contact">Get in touch ↗</Link>
+        </div>
+      </div>
+      <div className="hero-visual" role="img" aria-label="Illustration of a workflow connected to document review and analysis">
+        <div className="visual-top"><span>Onboarding flow</span><span>Overview</span></div>
+        <div className="visual-flow">
+          <div className="visual-step"><span className="visual-icon">01</span><div><strong>Collect details</strong><small>Customer input</small></div></div>
+          <div className="visual-connector" />
+          <div className="visual-step"><span className="visual-icon">02</span><div><strong>Review documents</strong><small>Extraction &amp; checks</small></div></div>
+          <div className="visual-connector" />
+          <div className="visual-step"><span className="visual-icon">03</span><div><strong>Decision</strong><small>Ready for review</small></div></div>
+        </div>
+        <div className="visual-footer"><span><i /> Workflow connected</span><span>React · Node.js</span></div>
       </div>
     </section>
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Professional Experience</h2>
-      <ol className="career-timeline">
-        <li className="career-entry">
-          <div className="career-heading">
-            <h3>Qualtech Consultants</h3>
-            <span className="career-date">May 2025 – present</span>
-          </div>
-          <div className="career-role">
-            <h4>Associate Engineering Analyst</h4>
-            <span className="career-date">August 2025 – present</span>
-            <p>Contributed to a visual editor for financial onboarding. Built workflow validation and simulation tools and worked on document review interfaces for analysts.</p>
-          </div>
-          <div className="career-role">
-            <h4>Trainee</h4>
-            <span className="career-date">May – August 2025</span>
-            <p>Built a drag-and-drop page editor with configurable forms using React, Node.js and MongoDB.</p>
-          </div>
-        </li>
-        <li className="career-entry">
-          <div className="career-heading">
-            <h3>Telaverge</h3>
-            <span className="career-date">October 2024 – February 2025</span>
-          </div>
-          <div className="career-role">
-            <h4>Software Engineering Intern</h4>
-            <p>Developed and tested 5G core components, integrated APIs into a test automation platform and deployed services using Docker and Kubernetes.</p>
-          </div>
-        </li>
-      </ol>
+      <div className="featured-experience">
+        <div className="featured-intro">
+          <small>Current role · May 2025 – present</small>
+          <h3>Qualtech Consultants</h3>
+          <p>Building tools for financial onboarding and document review, from visual editors to the services behind them.</p>
+          <div className="experience-stack"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span></div>
+        </div>
+        <div className="experience-contributions">
+          <div><span>01</span><h4>Visual workflows</h4><p>Worked on an editor that lets teams design AI-assisted onboarding journeys. Built validation and simulation features to check flows before publication.</p></div>
+          <div><span>02</span><h4>Document review</h4><p>Built interfaces for extracting and comparing document information, and for reviewing findings within a case.</p></div>
+          <div><span>03</span><h4>From trainee to analyst</h4><p>Started in May 2025 building a drag-and-drop page editor with configurable forms. Moved into the Associate Engineering Analyst role in August 2025.</p></div>
+        </div>
+      </div>
+      <div className="previous-experience">
+        <div><small>Earlier experience · October 2024 – February 2025</small><h3>Telaverge Communications</h3><strong>Software Engineering Intern</strong></div>
+        <p>Developed and tested 5G core components, integrated APIs into a test automation platform and deployed services using Docker and Kubernetes.</p>
+      </div>
     </section>
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Personal Projects</h2>
