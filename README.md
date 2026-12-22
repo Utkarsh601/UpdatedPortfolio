@@ -20,6 +20,8 @@ For Vercel, add the same variables under Project Settings → Environment Variab
 
 The admin foundation is available at `/admin`. Set `ADMIN_PASSWORD` in the environment before using it. The password is never committed, and the login session uses an HTTP-only cookie.
 
+The admin project API uses PostgreSQL through Prisma. Set `DATABASE_URL`, then run `npx prisma migrate dev --name init` during local setup. Run `npx prisma generate` after installing dependencies. The API is available at `GET /api/admin/projects` and `POST /api/admin/projects` for authenticated admin sessions.
+
 ## Deployment checklist
 
 1. Import the repository and select the `feature/workflow-ui` branch for a preview deployment.
