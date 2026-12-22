@@ -13,16 +13,13 @@ export default function Home() {
           <Link href="/contact">Get in touch ↗</Link>
         </div>
       </div>
-      <div className="hero-visual" role="img" aria-label="Illustration of a workflow connected to document review and analysis">
-        <div className="visual-top"><span>Onboarding flow</span><span>Overview</span></div>
-        <div className="visual-flow">
-          <div className="visual-step"><span className="visual-icon">01</span><div><strong>Collect details</strong><small>Customer input</small></div></div>
-          <div className="visual-connector" />
-          <div className="visual-step"><span className="visual-icon">02</span><div><strong>Review documents</strong><small>Extraction &amp; checks</small></div></div>
-          <div className="visual-connector" />
-          <div className="visual-step"><span className="visual-icon">03</span><div><strong>Decision</strong><small>Ready for review</small></div></div>
-        </div>
-        <div className="visual-footer"><span><i /> Workflow connected</span><span>React · Node.js</span></div>
+      <div className="journey" aria-label="Career journey from Telaverge to Qualtech">
+        <div className="journey-heading"><small>My journey</small><span>2024 — Today</span></div>
+        <ol>
+          <li><span className="journey-year">2024</span><div><strong>Telaverge Communications</strong><p>Software Engineering Intern<br/>5G core development and testing</p></div></li>
+          <li><span className="journey-year">2025</span><div><strong>Qualtech Consultants</strong><p>Trainee<br/>Full-stack fintech application</p></div></li>
+          <li><span className="journey-year">Today</span><div><strong>Qualtech Consultants</strong><p>Associate Engineering Analyst<br/>AI-assisted financial services</p></div></li>
+        </ol>
       </div>
     </section>
     <section id="experience" aria-labelledby="experience-heading">
@@ -35,9 +32,9 @@ export default function Home() {
           <div className="experience-stack"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span></div>
         </div>
         <div className="experience-contributions">
-          <div><span>01</span><h4>Visual workflows</h4><p>Worked on an editor that lets teams design AI-assisted onboarding journeys. Built validation and simulation features to check flows before publication.</p></div>
-          <div><span>02</span><h4>Document review</h4><p>Built interfaces for extracting and comparing document information, and for reviewing findings within a case.</p></div>
-          <div><span>03</span><h4>From trainee to analyst</h4><p>Started in May 2025 building a drag-and-drop page editor with configurable forms. Moved into the Associate Engineering Analyst role in August 2025.</p></div>
+          <div><span>01 / Team project</span><h4>Frida AI Agent</h4><p>Contributed to the visual flow builder for financial onboarding. Built the flow export pipeline, graph validation, versioning and real-time simulation used before publishing an agent.</p></div>
+          <div><span>02 / Independent contribution</span><h4>IRIS Document Intelligence</h4><p>Built configurable document extraction and cross-document anomaly detection, then integrated the results into Frida’s fraud review workflow.</p></div>
+          <div><span>03 / Analytics interface</span><h4>Bank Statement Analyzer</h4><p>Built batch upload and status tracking interfaces, 13+ analytics views and PDF report generation for bank statement review.</p></div>
         </div>
       </div>
       <div className="previous-experience">
