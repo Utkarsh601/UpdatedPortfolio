@@ -12,9 +12,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <header id="top">
       <Link className="logo" href="/" aria-label="Utkarsh Mishra home">UM<span>.</span></Link>
       <nav>
-        <Link href="/#work">Work</Link>
-        <Link href="/#about">About</Link>
-        <a href="https://github.com/Utkarsh601">GitHub ↗</a>
+        <Link href="/#experience">Experience</Link>
+        <Link href="/#projects">Projects</Link>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -24,6 +23,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <h2>Let’s talk.</h2>
       <div className="row">
         <a href="mailto:utkarshmishra6102@gmail.com">Email Utkarsh ↗</a>
+        <a href="https://github.com/Utkarsh601">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/utkarshm01/">LinkedIn ↗</a>
         <a href="#top">Back to top ↑</a>
       </div>

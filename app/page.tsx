@@ -1,21 +1,20 @@
 import Link from 'next/link'
-import Planner from './Planner'
 
 export default function Home() {
   return <>
     <section className="hero">
-      <div>
-        <small>Utkarsh Mishra / Full-stack engineer</small>
-        <h1>From a visual<br/>flow to a<br/><span>working app.</span></h1>
-        <p>I build React editors and the backend services that run them. At Qualtech, I work on AI-assisted onboarding for financial services.</p>
-        <a className="action" href="#work">See experience ↓</a>
+      <small>Full-stack engineer · India</small>
+      <h1>Utkarsh Mishra<span>.</span></h1>
+      <p>I build web applications with React, TypeScript and Node.js. At Qualtech, I work on AI-assisted onboarding and document review tools for financial services.</p>
+      <div className="hero-actions">
+        <a className="action" href="#experience">View experience ↓</a>
+        <a href="#projects">View personal projects →</a>
       </div>
-      <Planner/>
     </section>
-    <section id="work" aria-label="Selected work">
-      <div className="row"><small>Selected work</small><small>Expand to read ↓</small></div>
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Professional Experience</h2>
       <details>
-        <summary><small>01 / Employment</small>Qualtech Consultants</summary>
+        <summary><small>Employment</small>Qualtech Consultants</summary>
         <div>
           <strong>Associate Engineering Analyst · August 2025 – present</strong>
           <p>I contributed to a visual editor that lets teams design onboarding flows. I built tools to validate and simulate workflows before publication, and worked on document review interfaces for analysts.</p>
@@ -24,20 +23,25 @@ export default function Home() {
         </div>
       </details>
       <details>
-        <summary><small>02 / Personal</small>Notizen</summary>
-        <div><p>A note-taking app with tags, search and pinned notes, built with React, Express and MongoDB.</p>
-          <Link href="/projects/notizen">Explore Notizen →</Link></div>
-      </details>
-      <details>
-        <summary><small>03 / Personal</small>Workflow portfolio</summary>
-        <div><p>A Next.js portfolio with an interactive event planner. Try the simulator above or see how the page works.</p>
-          <Link href="/projects/portfolio">Explore the build →</Link></div>
-      </details>
-      <details>
-        <summary><small>04 / Internship</small>Telaverge</summary>
+        <summary><small>Internship</small>Telaverge</summary>
         <div><strong>Software Engineering Intern · October 2024 – February 2025</strong>
           <p>I developed and tested 5G core components, integrated APIs into a test automation platform and deployed services using Docker and Kubernetes.</p></div>
       </details>
+    </section>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Personal Projects</h2>
+      <div className="project-grid">
+        <div className="project-card">
+          <h3>Notizen</h3>
+          <p>A note-taking app with tags, search and pinned notes, built with React, Express and MongoDB.</p>
+          <Link href="/projects/notizen">Explore Notizen →</Link>
+        </div>
+        <div className="project-card">
+          <h3>Workflow portfolio</h3>
+          <p>A Next.js portfolio with a small event-planning demo on its project page.</p>
+          <Link href="/projects/portfolio">Explore the build →</Link>
+        </div>
+      </div>
     </section>
     <section id="about">
       <div><small>About / India</small><h2>Utkarsh Mishra</h2></div>

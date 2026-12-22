@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function Portfolio() {
   return <article>
-    <Link href="/#work">← Selected work</Link>
+    <Link href="/#projects">← Personal projects</Link>
     <small>Personal project / Next.js · TypeScript</small>
     <h1>Workflow<span>.</span></h1>
     <p>I built this portfolio around a question that comes up when designing workflow editors. How do you show someone exactly what’s stopping a process from running?</p>

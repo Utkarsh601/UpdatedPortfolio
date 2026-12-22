@@ -19,7 +19,7 @@ nav,footer .row { font-size: 15px }
 header a,.action { text-decoration: none }
 .logo { font-size: 25px; font-weight: 850; letter-spacing: -.06em }
 small { font: 600 12px/1.5 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em }
-.hero,#about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5%; padding: clamp(56px,6vw,90px) 0; align-items: center }
+#about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5%; padding: clamp(56px,6vw,90px) 0; align-items: center }
 h1 { font-size: clamp(46px,5.55vw,80px); line-height: 1.02; letter-spacing: -.065em; margin: 22px 0 }
 h2 { font-size: clamp(30px,3.3vw,48px); letter-spacing: -.045em; line-height: 1.15; margin: 16px 0 }
 p { color: #c3ccd5; max-width: 54ch }
@@ -35,7 +35,7 @@ p { color: #c3ccd5; max-width: 54ch }
 .planner button { position: relative; margin-top: 30px }
 .planner button:before { content: ''; width: 1px; height: 30px; background: #789d90; position: absolute; bottom: 100%; left: 50% }
 [role=status] { margin: 20px auto 0; background: var(--ink); padding: 14px; border-radius: 8px; color: var(--mint); font-size: 14px; max-width: none }
-#work,footer { border-top: 1px solid #92a1aa; padding-top: 24px }
+#experience,#projects,footer { border-top: 1px solid #92a1aa; padding-top: 24px }
 details { border-bottom: 1px solid var(--line) }
 summary { display: flex; align-items: center; gap: 24px; padding: 24px 0; cursor: pointer; font-size: clamp(24px,3vw,40px); letter-spacing: -.045em }
 summary::-webkit-details-marker { display: none }
@@ -53,7 +53,7 @@ article { max-width: 740px; margin: 56px auto 88px }
 article small { display: block; margin-top: 52px }
 article h2 { font-size: 30px; margin-top: 42px }
 @media (max-width: 800px) {
-  .hero,#about { grid-template-columns: 1fr; gap: 32px; padding: 44px 0 }
+  #about { grid-template-columns: 1fr; gap: 32px; padding: 44px 0 }
   .hero h1 { font-size: clamp(40px,10.6vw,68px) }
   nav,footer .row,header,.row { gap: 12px; font-size: 14px }
   small { font-size: 11px }
@@ -71,3 +71,12 @@ article h2 { font-size: 30px; margin-top: 42px }
   html { scroll-behavior: smooth }
   button,a,summary { transition: color .18s, background-color .18s, border-color .18s }
 }
+
+.hero { padding: clamp(56px,8vw,116px) 0 }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 28px }
+.hero-actions .action { margin: 0 }
+#projects { margin-top: 48px }
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,300px),1fr)); gap: 16px }
+.project-card { border: 1px solid var(--line); border-radius: 12px; padding: 22px }
+.project-card h3 { margin: 0 0 8px }
+.project-card a { display: inline-block; margin-top: 16px; color: var(--mint) }

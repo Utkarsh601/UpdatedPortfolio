@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function Notizen() {
   return <article>
-    <Link href="/#work">← Selected work</Link>
+    <Link href="/#projects">← Personal projects</Link>
     <small>Personal project / React · Express · MongoDB</small>
     <h1>Notizen<span>.</span></h1>
     <p>Remember a phrase from a note, but forgot where you put it? Notizen lets you search your collection, group related notes with tags and pin the ones you keep coming back to.</p>
