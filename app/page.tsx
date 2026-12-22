@@ -29,7 +29,11 @@ export default function Home() {
           <small>Current role · May 2025 – present</small>
           <h3>Qualtech Consultants</h3>
           <p>Building tools for financial onboarding and document review, from visual editors to the services behind them.</p>
-          <div className="experience-stack"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span></div>
+          <div className="experience-stack" aria-label="Technologies used at Qualtech">
+            <span>React</span><span>Next.js</span><span>TypeScript</span><span>React Flow</span>
+            <span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Prisma</span>
+            <span>Redis</span><span>Socket.IO</span><span>AWS S3</span>
+          </div>
         </div>
         <div className="experience-contributions">
           <div><span>01 / Team project</span><h4>Frida AI Agent</h4><p>Contributed to the visual flow builder for financial onboarding. Built the flow export pipeline, graph validation, versioning and real-time simulation used before publishing an agent.</p></div>
