@@ -1,3 +1,5 @@
+import ContactForm from './ContactForm'
+
 export const metadata = {
   title: 'Contact',
   description: 'Contact Utkarsh Mishra about full-stack engineering opportunities and collaborations.',
@@ -18,6 +20,10 @@ export default function Contact() {
       <a href="https://www.linkedin.com/in/utkarshm01/">LinkedIn ↗</a>
       <a href="https://github.com/Utkarsh601">GitHub ↗</a>
       <p>Based in India.</p>
+    </div>
+    <div className="contact-form-wrap">
+      <small>Send a message</small>
+      <ContactForm />
     </div>
   </section>
 }
