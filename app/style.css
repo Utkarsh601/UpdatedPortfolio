@@ -90,3 +90,11 @@ nav .nav-contact { border: 1px solid #47655a; color: var(--mint); padding: 0 14p
   .brand-name { display: none }
   nav .nav-contact { padding: 0 9px }
 }
+
+.contact-page { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(28px, 7vw, 90px); align-items: start; min-height: 65vh; padding: clamp(72px, 10vw, 150px) 0 }
+.contact-page h1 { max-width: 12ch }
+.contact-card { display: flex; flex-direction: column; gap: 15px; padding: clamp(24px, 4vw, 42px); background: #171e25; border: 1px solid var(--line); border-radius: 16px }
+.contact-card span { color: var(--mint); font: 600 12px ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em; margin-top: 12px }
+.contact-card a { overflow-wrap: anywhere }
+.contact-card p { margin-top: 10px }
+@media (max-width: 800px) { .contact-page { grid-template-columns: 1fr; min-height: auto } }

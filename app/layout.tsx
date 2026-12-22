@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <nav aria-label="Main navigation">
         <Link href="/#experience">Experience</Link>
         <Link href="/#projects">Projects</Link>
-        <a className="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <Link className="nav-contact" href="/contact">Contact <span aria-hidden="true">↗</span></Link>
       </nav>
     </header>
     <main id="main">{children}</main>
@@ -22,7 +22,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <small>Contact</small>
       <h2>Let’s talk.</h2>
       <div className="row">
-        <a href="mailto:utkarshmishra6102@gmail.com">Email Utkarsh ↗</a>
+        <Link href="/contact">Get in touch ↗</Link>
         <a href="https://github.com/Utkarsh601">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/utkarshm01/">LinkedIn ↗</a>
         <a href="#top">Back to top ↑</a>
