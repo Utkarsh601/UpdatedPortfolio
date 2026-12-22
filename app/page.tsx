@@ -16,8 +16,8 @@ export default function Home() {
       <div className="journey" aria-label="Career journey from Telaverge to Qualtech">
         <div className="journey-heading"><small>My journey</small><span>2024 — Today</span></div>
         <ol>
-          <li><span className="journey-year">2024</span><div><strong>Telaverge Communications</strong><p>Software Engineering Intern<br/>5G core development and testing</p></div></li>
-          <li><span className="journey-year">2025</span><div><strong>Qualtech Consultants</strong><p>Trainee<br/>Full-stack fintech application</p></div></li>
+          <li><span className="journey-year">2024</span><div><strong>Telaverge Communications</strong><p>Software Engineering Intern</p></div></li>
+          <li><span className="journey-year">2025</span><div><strong>Qualtech Consultants</strong><p>Trainee</p></div></li>
           <li><span className="journey-year">Today</span><div><strong>Qualtech Consultants</strong><p>Associate Engineering Analyst<br/>AI-assisted financial services</p></div></li>
         </ol>
       </div>
@@ -77,6 +77,40 @@ export default function Home() {
         <div className="skill-group"><h3>Backend</h3><p>Node.js, Express, REST APIs and Socket.IO</p><span>Onboarding services at Qualtech</span></div>
         <div className="skill-group"><h3>Data</h3><p>PostgreSQL, Prisma, MongoDB and Redis</p><span>Professional work and Notizen</span></div>
         <div className="skill-group"><h3>Applied AI</h3><p>Agent workflows, OCR integration and document intelligence</p><span>Financial services work at Qualtech</span></div>
+      </div>
+    </section>
+    <section id="education" aria-labelledby="education-heading">
+      <div className="section-heading">
+        <small>Education and achievements</small>
+        <h2 id="education-heading">The foundations behind the work.</h2>
+      </div>
+      <div className="education-grid">
+        <div className="education-card education-card--wide">
+          <small>2021 – 2025</small>
+          <h3>B.Tech in Computer Science and Engineering</h3>
+          <p>G.L. Bajaj Institute of Technology and Management</p>
+        </div>
+        <div className="education-card">
+          <small>Problem solving</small>
+          <h3>380+</h3>
+          <p>LeetCode problems solved in Java</p>
+          <a href="https://leetcode.com/u/UtkarshM01/">View profile ↗</a>
+        </div>
+        <div className="education-card">
+          <small>Cloud learning</small>
+          <h3>15+</h3>
+          <p>Google Cloud Skill Badges</p>
+        </div>
+      </div>
+      <div className="certifications">
+        <div><small>Certifications</small></div>
+        <ul>
+          <li><span>Artificial Intelligence with RAG - NamasteDev</span><time>Aug – Dec 2026</time></li>
+          <li><span>ReactJS · NamasteDev</span><time>Mar – Jun 2024</time></li>
+          <li><span>Artificial Intelligence -Ducat</span><time>Jul 2023 – Jul 2024</time></li>
+          <li><span>Web Development Master Course -Dot Batch</span><time>Jan – Jun 2023</time></li>
+          <li><span>Java + DSA - Alpha</span><time>Aug – Nov 2022</time></li>
+        </ul>
       </div>
     </section>
   </>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Utkarsh Mishra · Workflow portfolio preview</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif;--bg:#faf6ed;--ink:#24221e;--accent:#aa3c17}
+body[data-mode="1"]{--bg:#101419;--ink:#eef2f6;--accent:#9df1c7}
+body[data-mode="2"]{--bg:#203ed6;--ink:#fff;--accent:#f1ff78}
+a,button{color:inherit;font:inherit;cursor:pointer;text-underline-offset:5px}
+button{background:none;border:0;padding:0}
+a:hover,summary:hover{color:var(--accent)}
+aside{background:#eeeef0;color:#272833;display:flex;justify-content:center;padding:8px;gap:4px}
+aside button{font:600 13px system-ui;padding:10px 18px;border-radius:6px}
+aside button[aria-pressed=true]{background:#25262b;color:white}
+main,header,footer{width:min(1160px,88%);margin:auto}
+header,footer,nav,.row{display:flex;justify-content:space-between;align-items:center;gap:24px}
+header,footer{padding:26px 0}
+header{border-bottom:1px solid color-mix(in srgb,currentColor 24%,transparent)}
+nav a,header a{text-decoration:none;font-size:15px}
+.logo{font-weight:800;letter-spacing:-.06em;font-size:24px}
+.logo span,em,small,b{color:var(--accent)}
+small,.label{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font:400 clamp(68px,8.9vw,126px)/.91 Georgia,serif;letter-spacing:-.065em;margin:24px 0}
+p{max-width:54ch}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4%;padding:6vw 0}
+.art{width:100%;color:var(--accent)}
+.action{display:inline-block;padding:13px 21px;background:var(--accent);color:var(--bg);text-decoration:none;border-radius:40px;margin-top:28px;font-weight:650;font-size:15px}
+.action:hover{color:var(--bg);filter:brightness(.9)}
+.list{padding:24px 0;border-top:1px solid}
+details{border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:24px;padding:22px 0;font-size:clamp(22px,3vw,40px);letter-spacing:-.045em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto}
+details[open] summary:after{content:'−'}
+details p{padding:0 0 28px;max-width:64ch}
+footer{flex-wrap:wrap;font-size:15px}
+[data-mode="1"] h1,[data-mode="2"] h1{font:650 clamp(46px,5.5vw,80px)/1.01 system-ui;letter-spacing:-.065em}
+[data-mode="1"] em{font-style:normal}
+[data-mode="1"] .action{border-radius:8px}
+.panel{background:radial-gradient(#34424b 1px,transparent 1px) 0 0/16px 16px,#151c22;border:1px solid #39444a;padding:24px;border-radius:18px;text-align:center}
+.panel .row{background:#151c22;padding:4px}
+.node{display:block;margin:auto;background:#1d2731;border:1px solid #45545e;border-radius:9px;width:78%;padding:12px;color:white;font-size:15px}
+.node[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 20px #9df1c718;color:var(--accent)}
+.node:before{content:'◇';margin-right:12px}
+.line{display:block;background:#789d90;width:1px;height:28px;margin:auto}
+#status{font-size:14px;color:var(--accent);background:#101419;padding:14px;margin:18px auto 0;border-radius:8px}
+[data-mode="2"] h1{font-size:clamp(42px,8vw,110px);margin:48px 0}
+[data-mode="2"] summary{font-size:clamp(32px,5vw,64px);font-weight:550}
+[data-mode="2"] details[open] summary{color:var(--accent)}
+[data-mode="2"] .list{margin-top:42px}
+@media(max-width:780px){
+.hero{grid-template-columns:1fr;gap:32px;padding:44px 0}
+.art{max-width:320px;margin:auto}
+aside button{padding:9px 8px;font-size:12px}
+nav,header,summary{gap:12px}
+header a,nav a{font-size:13px}
+.panel{padding:14px}
+summary{flex-wrap:wrap}
+summary small{width:100%}
+footer{gap:14px}
+}
+</style>
+<aside aria-label="Design concepts"><button>01 Editorial</button><button>02 Workflow</button><button>03 Index</button></aside>
+<header><a href="#top" class="logo" aria-label="Utkarsh Mishra home">UM<span>.</span></a><nav><a href="#work">Work</a><a href="https://github.com/Utkarsh601">GitHub ↗</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero">
+<div><small>Full-stack engineer · India</small><h1>Utkarsh<br><em>Mishra</em></h1>
+<p>I build software for financial services, from editors that let teams design onboarding flows to tools that help analysts spot inconsistencies in documents.</p>
+<a href="#work" class="action">Explore my work ↓</a></div>
+<svg class="art" viewBox="0 0 480 460" role="img" aria-label="A woven ring drawn from fine overlapping ellipses">
+<g fill="none" stroke="currentColor" stroke-width=".85" id="rings"></g>
+<text x="240" y="452" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="11" letter-spacing="2">FIG. 01 / CONTINUITY</text></svg>
+</section>
+<section class="hero" hidden style="display:none">
+<div><small>Utkarsh Mishra / Full-stack engineer</small><h1>From a visual<br>flow to a<br><em>working app.</em></h1>
+<p>I build React editors and the backend services that run them. At Qualtech, I work on AI-assisted onboarding for financial services.</p><a class="action" href="#work">See experience ↓</a></div>
+<div class="panel"><div class="row"><small>Event planner</small><span class="label">Demo / 01</span></div>
+<i class="line"></i><button class="node" id="venue" aria-pressed="true">Venue booked</button><i class="line"></i>
+<button class="node" id="date" aria-pressed="false">Date pending</button><i class="line"></i>
+<button class="action" id="run" style="margin:0">Test invitation →</button>
+<p id="status" role="status">Toggle a step, then test the invitation.</p></div>
+</section>
+<section hidden><h1>Utkarsh Mishra<span style="color:var(--accent)">✳</span></h1><p>Full-stack engineer working across React, Node.js and applied AI. Based in India.</p></section>
+<div class="list" id="work"><div class="row"><small>Selected work</small><span class="label">Expand to read ↓</span></div>
+<details><summary><small>01 / Employment</small>Qualtech Consultants</summary><p>Associate Engineering Analyst · August 2025 – present<br><br>I contributed to a visual workflow editor for financial onboarding. I built tools to catch invalid steps and simulate a flow before publishing it. I also worked on document review tools for analysts.</p></details>
+<details><summary><small>02 / Personal</small>Notizen</summary><p>A note-taking app built with React, Express and MongoDB. I added search, tags and pinning so users can organize their notes and find them again. The public demo is currently offline.</p></details>
+<details><summary><small>03 / Internship</small>Telaverge</summary><p>Software Engineering Intern · October 2024 – February 2025<br><br>I developed and tested 5G network components and integrated APIs into a test automation platform.</p></details>
+</div>
+</main>
+<footer id="contact"><a href="mailto:utkarshmishra6102@gmail.com">Email Utkarsh ↗</a><a href="https://www.linkedin.com/in/utkarshm01/">LinkedIn ↗</a><a href="#">Back to top ↑</a></footer>
+<script>
+const $=q=>document.querySelector(q)
+$('#rings').innerHTML=Array.from({length:116},(_,i)=>'<ellipse cx="297" cy="220" rx="142" ry="83" transform="rotate('+i*360/116+' 240 220) rotate(34 297 220)"/>').join('')
+const tabs=[...document.querySelectorAll('aside button')]
+function show(i){
+ document.body.dataset.mode=i
+ tabs.forEach((t,j)=>t.setAttribute('aria-pressed',i===j))
+ document.querySelectorAll('section').forEach((s,j)=>{s.hidden=i!==j;s.style.display=i===j?'':'none'})
+ $('details').open=i===2
+}
+tabs.forEach((t,i)=>t.onclick=()=>show(i))
+show(1)
+const steps=[$('#venue'),$('#date')]
+const active=b=>b.getAttribute('aria-pressed')==='true'
+steps.forEach((b,i)=>b.onclick=()=>{
+ b.setAttribute('aria-pressed',!active(b))
+ b.textContent=(i?'Date':'Venue')+(active(b)?' booked':' pending')
+ $('#status').textContent='Updated. Test the invitation again.'
+})
+$('#run').onclick=()=>$('#status').textContent=steps.every(active)?'Ready to send. This demo sends no email.':'Blocked · '+steps.filter(b=>!active(b)).map(b=>b.textContent).join(' · ')
+</script></html>
