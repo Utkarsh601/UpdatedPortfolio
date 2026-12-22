@@ -4,6 +4,7 @@ type ContactPayload = {
   name?: unknown
   email?: unknown
   message?: unknown
+  website?: unknown
 }
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -20,6 +21,10 @@ export async function POST(request: Request) {
   const name = typeof payload.name === 'string' ? payload.name.trim() : ''
   const email = typeof payload.email === 'string' ? payload.email.trim() : ''
   const message = typeof payload.message === 'string' ? payload.message.trim() : ''
+
+  if (typeof payload.website === 'string' && payload.website.trim()) {
+    return NextResponse.json({ ok: true }, { headers: { 'Cache-Control': 'no-store' } })
+  }
 
   if (name.length < 2 || name.length > 80) {
     return NextResponse.json({ error: 'Enter a name between 2 and 80 characters.' }, { status: 400 })

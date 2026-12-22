@@ -27,6 +27,7 @@ export default function ContactForm() {
     <label>Name<input name="name" required minLength={2} maxLength={80} autoComplete="name" /></label>
     <label>Email<input name="email" type="email" required maxLength={160} autoComplete="email" /></label>
     <label>Message<textarea name="message" required minLength={10} maxLength={3000} rows={6} /></label>
+    <label className="website-field" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
     <button className="action" type="submit" disabled={status === 'sending'}>{status === 'sending' ? 'Sending…' : 'Send message →'}</button>
     <p className="form-status" role="status">{status === 'sent' ? 'Message sent. Thank you for reaching out.' : status === 'error' ? error : 'I usually reply by email.'}</p>
   </form>
