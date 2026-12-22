@@ -24,16 +24,7 @@ h2 { font-size: clamp(30px,3.3vw,48px); letter-spacing: -.045em; line-height: 1.
 p { color: #c3ccd5; max-width: 54ch }
 .action { display: inline-block; background: var(--mint); color: var(--ink); padding: 13px 21px; font-size: 15px; font-weight: 670; border-radius: 8px; margin-top: 28px; border: none }
 .action:hover { background: #bcffdc; color: var(--ink) }
-.planner { background: radial-gradient(#34424b 1px,transparent 1px) 0 0/16px 16px,#151c22; border: 1px solid #39444a; border-radius: 18px; padding: 26px; text-align: center }
-.planner .row { background: #151c22; padding: 4px }
 .row small:last-child { color: #c3ccd5 }
-.node { display: block; background: #1d2731; border: 1px solid #556675; border-radius: 9px; width: 78%; margin: auto; padding: 13px; font-size: 15px }
-.node span { margin-right: 10px }
-.node[aria-pressed=true] { border-color: var(--mint); box-shadow: 0 0 20px #9df1c718; color: var(--mint) }
-.node:hover { background: #283941 }
-.planner button { position: relative; margin-top: 30px }
-.planner button:before { content: ''; width: 1px; height: 30px; background: #789d90; position: absolute; bottom: 100%; left: 50% }
-[role=status] { margin: 20px auto 0; background: var(--ink); padding: 14px; border-radius: 8px; color: var(--mint); font-size: 14px; max-width: none }
 #experience,#projects,#skills,footer { border-top: 1px solid #92a1aa; padding-top: 24px }
 strong { display: block; margin-bottom: 8px }
 #about { align-items: start }
@@ -48,12 +39,10 @@ article h2 { font-size: 30px; margin-top: 42px }
   .hero h1 { font-size: clamp(40px,10.6vw,68px) }
   nav,footer .row,header,.row { gap: 12px; font-size: 14px }
   small { font-size: 11px }
-  .planner { padding: 14px }
 }
 @media (max-width: 370px) {
   nav,footer .row { font-size: 12px; gap: 8px }
   small { letter-spacing: .02em }
-  .node { width: 94% }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth }
@@ -127,8 +116,6 @@ nav .nav-contact { border: 1px solid #47655a; color: var(--mint); padding: 0 14p
 .case-body section + section { padding-top: 30px; border-top: 1px solid var(--line) }
 .case-body h2 { margin: 0 0 18px }
 .case-body p { max-width: 62ch }
-.case-body .planner { margin: 26px 0; max-width: 550px }
-.next-case { display: inline-block; color: var(--mint); padding: 20px 0; border-top: 1px solid var(--line) }
 @media (max-width: 700px) {
   .case-body { grid-template-columns: 1fr }
   .case-index { flex-direction: row; flex-wrap: wrap; gap: 8px 20px }

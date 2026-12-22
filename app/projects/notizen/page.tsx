@@ -36,6 +36,5 @@ export default function Notizen() {
         </section>
       </div>
     </div>
-    <Link className="next-case" href="/projects/portfolio">Next project · Workflow portfolio →</Link>
   </article>
 }

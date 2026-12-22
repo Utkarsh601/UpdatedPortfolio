@@ -50,11 +50,6 @@ export default function Home() {
           <p>A note-taking app with tags, search and pinned notes, built with React, Express and MongoDB.</p>
           <Link href="/projects/notizen">Explore Notizen →</Link>
         </div>
-        <div className="project-card">
-          <h3>Workflow portfolio</h3>
-          <p>A Next.js portfolio with a small event-planning demo on its project page.</p>
-          <Link href="/projects/portfolio">Explore the build →</Link>
-        </div>
       </div>
     </section>
     <section id="about" aria-labelledby="about-heading">
