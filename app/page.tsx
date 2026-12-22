@@ -13,20 +13,34 @@ export default function Home() {
     </section>
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Professional Experience</h2>
-      <details>
-        <summary><small>Employment</small>Qualtech Consultants</summary>
-        <div>
-          <strong>Associate Engineering Analyst · August 2025 – present</strong>
-          <p>I contributed to a visual editor that lets teams design onboarding flows. I built tools to validate and simulate workflows before publication, and worked on document review interfaces for analysts.</p>
-          <strong>Trainee · May – August 2025</strong>
-          <p>I built a drag-and-drop page editor with configurable forms in React, Node.js and MongoDB.</p>
-        </div>
-      </details>
-      <details>
-        <summary><small>Internship</small>Telaverge</summary>
-        <div><strong>Software Engineering Intern · October 2024 – February 2025</strong>
-          <p>I developed and tested 5G core components, integrated APIs into a test automation platform and deployed services using Docker and Kubernetes.</p></div>
-      </details>
+      <ol className="career-timeline">
+        <li className="career-entry">
+          <div className="career-heading">
+            <h3>Qualtech Consultants</h3>
+            <span className="career-date">May 2025 – present</span>
+          </div>
+          <div className="career-role">
+            <h4>Associate Engineering Analyst</h4>
+            <span className="career-date">August 2025 – present</span>
+            <p>Contributed to a visual editor for financial onboarding. Built workflow validation and simulation tools and worked on document review interfaces for analysts.</p>
+          </div>
+          <div className="career-role">
+            <h4>Trainee</h4>
+            <span className="career-date">May – August 2025</span>
+            <p>Built a drag-and-drop page editor with configurable forms using React, Node.js and MongoDB.</p>
+          </div>
+        </li>
+        <li className="career-entry">
+          <div className="career-heading">
+            <h3>Telaverge</h3>
+            <span className="career-date">October 2024 – February 2025</span>
+          </div>
+          <div className="career-role">
+            <h4>Software Engineering Intern</h4>
+            <p>Developed and tested 5G core components, integrated APIs into a test automation platform and deployed services using Docker and Kubernetes.</p>
+          </div>
+        </li>
+      </ol>
     </section>
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Personal Projects</h2>

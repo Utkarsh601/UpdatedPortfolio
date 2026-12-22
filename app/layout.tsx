@@ -10,11 +10,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return <html lang="en"><body>
     <a className="skip" href="#main">Skip to content</a>
     <header id="top">
-      <Link className="logo" href="/" aria-label="Utkarsh Mishra home">UM<span>.</span></Link>
-      <nav>
+      <Link className="logo" href="/" aria-label="Utkarsh Mishra home"><span className="logo-mark" aria-hidden="true">UM</span><span className="brand-name">Utkarsh Mishra</span></Link>
+      <nav aria-label="Main navigation">
         <Link href="/#experience">Experience</Link>
         <Link href="/#projects">Projects</Link>
-        <a href="#contact">Contact</a>
+        <a className="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
     <main id="main">{children}</main>
