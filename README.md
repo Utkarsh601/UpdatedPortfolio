@@ -20,9 +20,11 @@ For Vercel, add the same variables under Project Settings → Environment Variab
 
 The admin foundation is available at `/admin`. Set `ADMIN_PASSWORD` in the environment before using it. The password is never committed, and the login session uses an HTTP-only cookie.
 
-The admin project API uses PostgreSQL through Prisma. Set `DATABASE_URL`, then run `npx prisma migrate dev --name init` during local setup. Run `npx prisma generate` after installing dependencies. The API is available at `GET /api/admin/projects` and `POST /api/admin/projects` for authenticated admin sessions.
+The admin project API uses Supabase. Run `supabase/schema.sql` in the Supabase SQL Editor, including on existing installations. It replaces the earlier anonymous access policies while retaining existing rows. Set `SUPABASE_SECRET_KEY` to a Supabase secret key in the server environment. Keep it separate from the publishable key and out of client code. Sign in again to start a new admin session.
 
-Supabase’s browser client is available through `lib/supabase-browser.ts`. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in `.env.local` for Supabase features. These two values identify the public project client. Prisma still requires `DATABASE_URL` for the PostgreSQL project API.
+In the dashboard, save a draft or publish a project. Use **Preview** to view a saved record privately and **Edit** to make changes. **Save and unpublish** removes a published project from the public list and its detail page. The public site uses the publishable key and reads published records only.
+
+Supabase clients are available through `lib/supabase-browser.ts` and `lib/supabase-server.ts`. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in `.env.local` for Supabase features.
 
 ## Deployment checklist
 

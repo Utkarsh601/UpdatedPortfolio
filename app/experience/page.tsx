@@ -25,8 +25,9 @@ export default function Experience() {
       <div className="experience-work-grid">
         <div>
           <small>Contribution area</small>
-          <h3>Configurable workflows</h3>
-          <p>Worked on a visual editor for AI-assisted onboarding journeys. Built features for creating, validating, simulating and preparing workflows for publication.</p>
+          <h3>Frida and the Basil visual builder</h3>
+          <p>Frida follows conversation flows designed and published in Basil. I worked on the visual editor and its validation and simulation tools, so administrators can check the customer journey before an agent goes live.</p>
+          <p>Administrators can choose a voice and language for each agent. Customers can talk to the agent on the customer site, where they answer questions, fill out forms, complete verification, and submit documents.</p>
         </div>
         <div>
           <small>Contribution area</small>

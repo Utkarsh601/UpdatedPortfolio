@@ -2,6 +2,7 @@ import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { adminCookieName, isAdminTokenValid } from '../../lib/admin-auth'
 import LogoutButton from './LogoutButton'
+import ProjectsPanel from './ProjectsPanel'
 
 export const dynamic = 'force-dynamic'
 
@@ -16,5 +17,6 @@ export default async function Admin() {
       <article><small>Experience</small><strong>2</strong><p>Qualtech and Telaverge are published.</p><span>Experience currently lives in reviewed source content.</span></article>
       <article><small>Messages</small><strong>API</strong><p>Contact delivery is connected through Resend when configured.</p><span>Messages are delivered to the configured email.</span></article>
     </div>
+    <ProjectsPanel />
   </main>
 }
