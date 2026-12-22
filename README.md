@@ -18,6 +18,8 @@ The contact form uses `POST /api/contact`. Without delivery variables it returns
 
 For Vercel, add the same variables under Project Settings → Environment Variables for Preview and Production, then redeploy. Keep the sender address verified in Resend before using a custom domain.
 
+The admin foundation is available at `/admin`. Set `ADMIN_PASSWORD` in the environment before using it. The password is never committed, and the login session uses an HTTP-only cookie.
+
 ## Deployment checklist
 
 1. Import the repository and select the `feature/workflow-ui` branch for a preview deployment.

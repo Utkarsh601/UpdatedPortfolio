@@ -49,6 +49,24 @@ article h2 { font-size: 30px; margin-top: 42px }
   button,a { transition: color .18s, background-color .18s, border-color .18s }
 }
 
+.admin-login { min-height: 75vh; display: grid; place-items: center }
+.admin-panel { width: min(100%, 460px); padding: clamp(25px, 5vw, 45px); border: 1px solid var(--line); border-radius: 16px; background: #171e25 }
+.admin-panel h1 { font-size: clamp(42px, 7vw, 66px); margin: 18px 0 14px }
+.admin-form { display: grid; gap: 18px; margin-top: 28px }
+.admin-form label { display: grid; gap: 7px; font-size: 14px }
+.admin-form input { border: 1px solid #45555a; border-radius: 8px; padding: 12px 14px; background: #101419; color: var(--white); font: inherit }
+.admin-form input:focus { border-color: var(--mint); outline: 2px solid #9df1c744 }
+.admin-form .action { width: fit-content; margin: 0 }
+.admin-page { min-height: 75vh; padding: 60px 0 100px }
+.admin-toolbar { display: flex; justify-content: space-between; align-items: start; gap: 20px; border-bottom: 1px solid var(--line); padding-bottom: 28px }
+.admin-toolbar h1 { font-size: clamp(38px, 5vw, 58px); margin: 12px 0 0 }
+.admin-logout { border: 1px solid #47655a; border-radius: 8px; padding: 10px 14px; background: transparent; color: var(--mint) }
+.admin-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px }
+.admin-cards article { margin: 0; padding: 24px; border: 1px solid var(--line); border-radius: 14px; background: #171e25 }
+.admin-cards strong { display: block; color: var(--mint); font-size: 42px; margin: 14px 0 8px }
+.admin-cards span { display: block; color: #aebdb7; font-size: 13px; margin-top: 24px }
+@media (max-width: 700px) { .admin-cards { grid-template-columns: 1fr } .admin-toolbar { align-items: center } }
+
 .hero { padding: clamp(56px,8vw,116px) 0 }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 28px }
 .hero-actions .action { margin: 0 }
