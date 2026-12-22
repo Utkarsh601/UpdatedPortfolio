@@ -22,6 +22,8 @@ The admin foundation is available at `/admin`. Set `ADMIN_PASSWORD` in the envir
 
 The admin project API uses PostgreSQL through Prisma. Set `DATABASE_URL`, then run `npx prisma migrate dev --name init` during local setup. Run `npx prisma generate` after installing dependencies. The API is available at `GET /api/admin/projects` and `POST /api/admin/projects` for authenticated admin sessions.
 
+Supabase’s browser client is available through `lib/supabase-browser.ts`. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in `.env.local` for Supabase features. These two values identify the public project client. Prisma still requires `DATABASE_URL` for the PostgreSQL project API.
+
 ## Deployment checklist
 
 1. Import the repository and select the `feature/workflow-ui` branch for a preview deployment.
